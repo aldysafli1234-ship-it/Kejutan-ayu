@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HBD Ayu Wulandari ❤️</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --pink-dark: #ff4d94;
+            --pink-light: #ffeef8;
+        }
+        body {
+            margin: 0; padding: 0;
+            background-color: var(--pink-light);
+            font-family: 'Quicksand', sans-serif;
+            color: #444;
+            overflow-x: hidden;
+        }
+        .container {
+            max-width: 500px; margin: auto; padding: 20px; text-align: center;
+        }
+        .header { margin-top: 50px; animation: fadeIn 2s; }
+        h1 { font-family: 'Dancing Script', cursive; font-size: 3em; color: var(--pink-dark); margin-bottom: 10px; }
+        
+        .photo-frame {
+            width: 250px; height: 250px;
+            margin: 20px auto;
+            border: 8px solid white;
+            border-radius: 20px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            overflow: hidden;
+            background: #ddd; /* Warna pengganti sebelum ada foto */
+        }
+        .photo-frame img { width: 100%; height: 100%; object-fit: cover; }
+
+        .counter {
+            background: white; padding: 15px; border-radius: 15px;
+            margin: 20px 0; box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        .counter p { margin: 5px 0; font-weight: 600; color: var(--pink-dark); }
+
+        .letter {
+            background: white; padding: 30px; border-radius: 20px;
+            text-align: left; line-height: 1.6; font-size: 0.95em;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            margin-bottom: 50px; white-space: pre-line; /* Agar spasi enter terjaga */
+        }
+        .letter h3 { text-align: center; color: var(--pink-dark); font-family: 'Dancing Script', cursive; font-size: 1.8em; }
+
+        /* Musik Player Tersembunyi */
+        .music-box { margin-bottom: 20px; }
+
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+        
+        .floating-hearts {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            pointer-events: none; z-index: -1;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>Happy Birthday, Ayu!</h1>
+        <p><i>"Happy birthday, kamu yang paling aku sayang."</i></p>
+    </div>
+
+    <div class="music-box">
+        <iframe width="0" height="0" src="https://www.youtube.com/embed/UzKdy75GqXQ?autoplay=1" frameborder="0" allow="autoplay"></iframe>
+        <p style="font-size: 0.7em; color: #888;">♪ Memutar lagu favorit kita...</p>
+    </div>
+
+    <div class="photo-frame">
+        <img src="https://via.placeholder.com/300x300?text=Foto+Ayu+Wulandari" alt="Ayu Wulandari">
+    </div>
+
+    <div class="counter">
+        <p>Sudah bareng sejak: 09-09-2020</p>
+        <p id="days-together"></p>
+    </div>
+
+    <div class="letter">
+        <h3>Untuk Ayu Wulandari...</h3>
+        Selamat ulang tahun, Ayu Wulandari, perempuan yang paling berarti di hidup aku ❤️
+
+        Hari ini umur kau jadi 23 tahun, dan jujur bae aku masih sering dak nyangko kalo aku biso punyo kau dalam hidup aku. Dulu kito cuma satu kelas waktu SMA, tapi sekarang kito jadi duo wong yang samo-samo lagi berjuang buat masa depan… itu bukan hal kecik, dan aku bersyukur nian samo itu.
+
+        Aku tau perjalanan kito dak selalu mulus. Kito lagi samo-samo berjuang, lagi capek-capeknyo kerjo, lagi pelan-pelan nabung buat mimpi kito di umur 26 gek. Kito bukan dari keluarga yang berado, tapi justru itu yang buat aku makin yakin kalo kito kuat. Kito tau nian rasanyo mulai dari bawah, dan aku bangga nian samo kau yang dak pernah nyerah.
+
+        Aku jugo nak jujur… kau tu baek nian samo aku. Kau sabar nian ngadepi aku yang kadang emosian, yang masih banyak kekurangan, bahkan aku masih punyo masalah macam hutang. Tapi kau tetap ado. Kau dak ninggalin aku. Kau tetap di samping aku, nemenin aku pelan-pelan jadi lebih baik. Itu hal yang dak bakal aku lupoke.
+
+        Aku sayang semuo tentang kau. Kau yang setia, kau yang cantik, kau yang kadang manjo, kadang ngambek, kadang jugo marah kalo aku salah. Justru itulah yang buat kau jadi kau… dan aku jatuh cinto samo semuo itu, bukan cuma bagian baiknyo bae.
+
+        Di ulang tahun kau ini, aku dak janji yang muluk-muluk. Tapi aku janji satu hal: aku bakal terus berusaha jadi laki-laki yang lebih baek buat kau. Lebih sabar, lebih dewasa, lebih tanggung jawab, dan lebih pantes buat masa depan kito bareng.
+
+        Semoga di umur kau yang sekarang, semuo doa dan harapan kau pelan-pelan jadi kenyataan. Semoga kau selalu dikasih kesehatan, kebahagiaan, dan kekuatan buat jalanin semuo yang kau hadapi. Dan aku berharap… aku masih biso ado di setiap langkah kau ke depan.
+
+        Terima kasih sudah milih buat tetap samo aku sampai hari ini.
+        Aku sayang kau, Yu. Lebih dari yang biso aku jelaske dengan kato-kato.
+
+        Selamat ulang tahun, cintoku 🤍
+    </div>
+
+    <p style="font-size: 0.8em; color: #aaa; margin-bottom: 30px;">Dibuat dengan sayang oleh Bos-mu.</p>
+</div>
+
+<script>
+    // Menghitung hari jadian
+    const startDate = new Date("2020-09-09");
+    const today = new Date();
+    const diffTime = Math.abs(today - startDate);
+    const diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24)); 
+    document.getElementById("days-together").innerText = diffDays + " Hari Bersama";
+</script>
+
+</body>
+</html>
